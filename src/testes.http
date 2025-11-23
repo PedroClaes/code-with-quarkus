@@ -1,0 +1,31 @@
+### Teste 1: Listar todos os Cursos (GET)
+# @no-log
+GET http://localhost:8080/cursos
+Accept: application/json
+
+###
+# ---------------------------------
+### Teste 2: Cadastrar um novo Usuário (POST)
+# @no-log
+POST http://localhost:8080/usuarios
+Content-Type: application/json
+
+{
+  "nmUsuario": "Usuario de Teste",
+  "dsEmail": "teste@email.com",
+  "dsSenha": "senha123",
+  "dtNascimento": "1995-10-20"
+}
+
+###
+# ---------------------------------
+### Teste 3: Listar todos os Usuários (GET)
+# @no-log
+GET http://localhost:8080/usuarios
+Accept: application/json
+
+###
+# ---------------------------------
+### Teste 4: Deletar o usuário (DELETE)
+# @no-log
+DELETE http://localhost:8080/usuarios/4
